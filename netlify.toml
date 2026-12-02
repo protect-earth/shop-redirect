@@ -1,0 +1,11 @@
+[[redirects]]
+from = "/products/*"
+to = "https://protect.earth/act-now/sponsor/:splat"
+status = 301
+force = true
+
+[[redirects]]
+from = "/*"
+to = "https://protect.earth/act-now/sponsor/"
+status = 301
+force = true
